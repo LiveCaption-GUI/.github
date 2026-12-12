@@ -32,7 +32,7 @@
 | 设备 | Apple Silicon（M1 及以上） |
 | 系统 | macOS 14.2+ |
 | 依赖 | [uv](https://docs.astral.sh/uv/)（`brew install uv`） |
-| 模型 | 首次启动自动下载（约 3.4 GB） |
+| 模型 | 首次启动自动下载（约 2 GB） |
 
 ## 许可证
 

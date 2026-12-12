@@ -32,7 +32,7 @@ Real-time captions · speaker diarization · transcribe any supported language, 
 | Device | Apple Silicon (M1 or later) |
 | System | macOS 14.2+ |
 | Dependency | [uv](https://docs.astral.sh/uv/) (`brew install uv`) |
-| Models | Downloaded automatically on first launch (~3.4 GB) |
+| Models | Downloaded automatically on first launch (~2 GB) |
 
 ## License
 
