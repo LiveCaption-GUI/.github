@@ -4,8 +4,6 @@
 
 # LiveCaption GUI
 
-**A native macOS front-end for [livecaption](https://github.com/six-ddc/livecaption)**
-
 Real-time captions · speaker diarization · transcribe any supported language, translate into any other — all on-device, no cloud, no subscription
 
 [Download DMG](https://github.com/LiveCaption-GUI/livecaption-gui.github.io/releases/latest) · [Website](https://livecaption-gui.github.io) · [Source](https://github.com/LiveCaption-GUI/livecaption-gui.github.io) · [简体中文](README.cn.md)
