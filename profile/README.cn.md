@@ -41,7 +41,9 @@
 
 ## 许可证
 
-本组织下的代码以 [MIT](https://github.com/LiveCaption-GUI/livecaption-gui.github.io/blob/main/LICENSE) 许可证发布。上游引擎与各识别/翻译模型的许可条款单独适用。
+- **网站内容**（[livecaption-gui.github.io](https://github.com/LiveCaption-GUI/livecaption-gui.github.io)）以 [MIT](https://github.com/LiveCaption-GUI/livecaption-gui.github.io/blob/main/LICENSE) 许可证发布。
+- **LiveCaption GUI 应用**以二进制形式分发，遵循[专有许可协议](https://github.com/LiveCaption-GUI/livecaption-gui-release/blob/main/LICENSE)：语音识别免费，翻译需要激活码。
+- 上游 livecaption 引擎与各识别/翻译模型的许可条款单独适用。
 
 ## 致谢
 

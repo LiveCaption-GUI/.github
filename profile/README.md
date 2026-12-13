@@ -41,7 +41,9 @@ Real-time captions · speaker diarization · transcribe any supported language, 
 
 ## License
 
-Code in this organization is released under the [MIT](https://github.com/LiveCaption-GUI/livecaption-gui.github.io/blob/main/LICENSE) license. The upstream engine and each recognition/translation model are subject to their own license terms.
+- **Website content** ([livecaption-gui.github.io](https://github.com/LiveCaption-GUI/livecaption-gui.github.io)) is released under the [MIT](https://github.com/LiveCaption-GUI/livecaption-gui.github.io/blob/main/LICENSE) license.
+- **The LiveCaption GUI applications** are distributed as binaries under a [proprietary license](https://github.com/LiveCaption-GUI/livecaption-gui-release/blob/main/LICENSE): speech recognition is free, translation requires a license code.
+- The upstream livecaption engine and each recognition/translation model are subject to their own license terms.
 
 ## Acknowledgements
 
