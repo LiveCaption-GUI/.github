@@ -4,11 +4,11 @@
 
 # LiveCaption GUI
 
-**为 [livecaption](https://github.com/six-ddc/livecaption) 打造的原生 macOS 图形界面**
-
 实时字幕 · 说话人分离 · 任意支持的语言转录成文字，翻译成任何支持的另一种语言 —— 全部在本机运行，无云端、无订阅
 
-[下载 DMG](https://github.com/LiveCaption-GUI/livecaption-gui-release/releases/latest) · [Website](https://livecaption-gui.app) · [源代码](https://github.com/LiveCaption-GUI/livecaption-gui.github.io) · [English](README.md)
+**macOS（Apple Silicon）和 Windows（NVIDIA CUDA / CPU）**
+
+[下载](https://github.com/LiveCaption-GUI/livecaption-gui-release/releases/latest) · [官网](https://livecaption-gui.app) · [English](README.md)
 
 </div>
 
@@ -16,23 +16,28 @@
 
 ## 关于
 
-[LiveCaption GUI](https://github.com/LiveCaption-GUI/livecaption-gui.github.io) 是 [six-ddc/livecaption](https://github.com/six-ddc/livecaption) 的非官方图形界面。上游是一个出色的命令行工具，我们在它的基础上提供原生的 macOS 窗口体验：
+[LiveCaption GUI](https://livecaption-gui.app) 是 [livecaption](https://github.com/six-ddc/livecaption) 实时语音引擎的原生图形界面，支持 macOS 和 Windows：
 
 - 🎙️ **多种音源** — 麦克风、Zoom / Teams / 浏览器系统音频、双轨分录、音频文件
-- ⚡ **实时流式识别** — MLX 驱动 Apple GPU，逐词上屏，句末二次识别纠偏
-- 👥 **说话人分离** — Sortformer 流式模型，最多 4 人，编号全程稳定
-- 🌍 **逐句翻译** — 混元 MT 模型，把实时转录文字翻译成任何支持的目标语言，带上下文与实时预览
+- ⚡ **实时流式识别** — 逐词上屏，句末二次识别纠偏（macOS 用 MLX 驱动 Apple GPU；Windows 用 faster-whisper，支持 NVIDIA CUDA 或 CPU）
+- 👥 **说话人分离** — 全程稳定的说话人标签
+- 🌍 **逐句翻译** — 把实时转录文字翻译成另一种支持的语言，带上下文与实时预览
 - 🫧 **悬浮字幕** — 字号、行宽、透明度可调，会议时钉在屏幕任意位置
 - 🔒 **本机隐私** — 音频与推理全部在设备上完成，联网仅用于首次下载模型
 
+## 免费与付费
+
+- **语音识别（转录）免费**，包括说话人分离和悬浮字幕。
+- **翻译需要激活码**。在[官网](https://livecaption-gui.app/#buy)购买后，在 设置 → 翻译 中激活，一个激活码可在 2 台设备使用。
+
 ## 系统要求
 
-| 项目 | 要求 |
-| --- | --- |
-| 设备 | Apple Silicon（M1 及以上） |
-| 系统 | macOS 14.2+ |
-| 依赖 | [uv](https://docs.astral.sh/uv/)（`brew install uv`） |
-| 模型 | 首次启动自动下载（约 2 GB） |
+| | macOS | Windows |
+| --- | --- | --- |
+| 设备 | Apple Silicon（M1 及以上） | 推荐 NVIDIA 显卡（CPU 可用） |
+| 系统 | macOS 14.2+ | Windows 10 22H2+ / Windows 11 |
+| 架构 | arm64 | x86-64（amd64） |
+| 模型 | 首次启动自动下载（约 2 GB），`uv` 会自动安装 | 首次启动自动下载 |
 
 ## 许可证
 
@@ -41,4 +46,4 @@
 ## 致谢
 
 - [six-ddc/livecaption](https://github.com/six-ddc/livecaption) — 核心引擎
-- [NVIDIA Nemotron](https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b) · [Qwen3-ASR](https://huggingface.co/Qwen) · [混元 MT](https://huggingface.co/tencent) · [Silero VAD](https://github.com/snakers4/silero-vad) — 模型
+- [NVIDIA Nemotron](https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b) · [Qwen3-ASR](https://huggingface.co/Qwen) · [混元 MT](https://huggingface.co/tencent) · [Whisper](https://github.com/openai/whisper) · [Opus-MT](https://huggingface.co/Helsinki-NLP) · [M2M100](https://huggingface.co/facebook/m2m100_418M) · [Silero VAD](https://github.com/snakers4/silero-vad) — 模型
