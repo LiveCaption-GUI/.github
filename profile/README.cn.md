@@ -8,7 +8,7 @@
 
 实时字幕 · 说话人分离 · 任意支持的语言转录成文字，翻译成任何支持的另一种语言 —— 全部在本机运行，无云端、无订阅
 
-[下载 DMG](https://github.com/LiveCaption-GUI/livecaption-gui.github.io/releases/latest) · [项目官网](https://livecaption-gui.github.io) · [源代码](https://github.com/LiveCaption-GUI/livecaption-gui.github.io) · [English](README.md)
+[下载 DMG](https://github.com/LiveCaption-GUI/livecaption-gui-release/releases/latest) · [Website](https://livecaption-gui.app) · [源代码](https://github.com/LiveCaption-GUI/livecaption-gui.github.io) · [English](README.md)
 
 </div>
 

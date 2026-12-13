@@ -6,7 +6,7 @@
 
 Real-time captions · speaker diarization · transcribe any supported language, translate into any other — all on-device, no cloud, no subscription
 
-[Download DMG](https://github.com/LiveCaption-GUI/livecaption-gui.github.io/releases/latest) · [Website](https://livecaption-gui.github.io) · [Source](https://github.com/LiveCaption-GUI/livecaption-gui.github.io) · [简体中文](README.cn.md)
+[Download DMG](https://github.com/LiveCaption-GUI/livecaption-gui-release/releases/latest) · [Website](https://livecaption-gui.app) · [Source](https://github.com/LiveCaption-GUI/livecaption-gui.github.io) · [简体中文](README.cn.md)
 
 </div>
 
