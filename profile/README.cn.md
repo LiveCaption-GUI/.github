@@ -16,7 +16,7 @@
 
 ## 关于
 
-[LiveCaption GUI](https://livecaption-gui.app) 是 [livecaption](https://github.com/six-ddc/livecaption) 实时语音引擎的原生图形界面，支持 macOS 和 Windows：
+[LiveCaption GUI](https://livecaption-gui.app) 是实时语音转录与翻译的原生图形界面，支持 macOS 和 Windows。macOS 版参考了 [livecaption](https://github.com/six-ddc/livecaption) 命令行引擎；Windows 版为完全自研引擎：
 
 - 🎙️ **多种音源** — 麦克风、Zoom / Teams / 浏览器系统音频、双轨分录、音频文件
 - ⚡ **实时流式识别** — 逐词上屏，句末二次识别纠偏（macOS 用 MLX 驱动 Apple GPU；Windows 用 faster-whisper，支持 NVIDIA CUDA 或 CPU）
@@ -43,9 +43,9 @@
 
 - **网站内容**（[livecaption-gui.github.io](https://github.com/LiveCaption-GUI/livecaption-gui.github.io)）以 [MIT](https://github.com/LiveCaption-GUI/livecaption-gui.github.io/blob/main/LICENSE) 许可证发布。
 - **LiveCaption GUI 应用**以二进制形式分发，遵循[专有许可协议](https://github.com/LiveCaption-GUI/livecaption-gui-release/blob/main/LICENSE)：语音识别免费，翻译需要激活码。
-- 上游 livecaption 引擎与各识别/翻译模型的许可条款单独适用。
+- livecaption 引擎（macOS）与各识别/翻译模型的许可条款单独适用。
 
 ## 致谢
 
-- [six-ddc/livecaption](https://github.com/six-ddc/livecaption) — 核心引擎
+- [six-ddc/livecaption](https://github.com/six-ddc/livecaption) — macOS 版引擎参考了该项目；Windows 版引擎为完全自研
 - [NVIDIA Nemotron](https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b) · [Qwen3-ASR](https://huggingface.co/Qwen) · [混元 MT](https://huggingface.co/tencent) · [Whisper](https://github.com/openai/whisper) · [Opus-MT](https://huggingface.co/Helsinki-NLP) · [M2M100](https://huggingface.co/facebook/m2m100_418M) · [Silero VAD](https://github.com/snakers4/silero-vad) — 模型

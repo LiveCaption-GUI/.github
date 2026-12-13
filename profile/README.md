@@ -16,7 +16,7 @@ Real-time captions · speaker diarization · transcribe any supported language, 
 
 ## About
 
-[LiveCaption GUI](https://livecaption-gui.app) is a native graphical front-end for the [livecaption](https://github.com/six-ddc/livecaption) real-time speech engine, available for macOS and Windows:
+[LiveCaption GUI](https://livecaption-gui.app) is a native graphical front-end for real-time speech transcription and translation, available for macOS and Windows. The macOS version references the [livecaption](https://github.com/six-ddc/livecaption) CLI engine; the Windows version is built on a fully self-developed engine:
 
 - 🎙️ **Multiple audio sources** — microphone, Zoom / Teams / browser system audio, dual-track cross-checking, audio files
 - ⚡ **Real-time streaming recognition** — word-by-word display with end-of-sentence second-pass correction (MLX on Apple Silicon, faster-whisper with NVIDIA CUDA or CPU on Windows)
@@ -43,9 +43,9 @@ Real-time captions · speaker diarization · transcribe any supported language, 
 
 - **Website content** ([livecaption-gui.github.io](https://github.com/LiveCaption-GUI/livecaption-gui.github.io)) is released under the [MIT](https://github.com/LiveCaption-GUI/livecaption-gui.github.io/blob/main/LICENSE) license.
 - **The LiveCaption GUI applications** are distributed as binaries under a [proprietary license](https://github.com/LiveCaption-GUI/livecaption-gui-release/blob/main/LICENSE): speech recognition is free, translation requires a license code.
-- The upstream livecaption engine and each recognition/translation model are subject to their own license terms.
+- The livecaption engine (macOS) and each recognition/translation model are subject to their own license terms.
 
 ## Acknowledgements
 
-- [six-ddc/livecaption](https://github.com/six-ddc/livecaption) — the core engine
+- [six-ddc/livecaption](https://github.com/six-ddc/livecaption) — referenced by the macOS engine; the Windows engine is fully self-developed
 - [NVIDIA Nemotron](https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b) · [Qwen3-ASR](https://huggingface.co/Qwen) · [Hunyuan MT](https://huggingface.co/tencent) · [Whisper](https://github.com/openai/whisper) · [Opus-MT](https://huggingface.co/Helsinki-NLP) · [M2M100](https://huggingface.co/facebook/m2m100_418M) · [Silero VAD](https://github.com/snakers4/silero-vad) — models
